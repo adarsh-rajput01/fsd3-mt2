@@ -5,6 +5,11 @@ Full Stack Development – MT2 Practical Examination project built with **React.
 **Submitted by:** Adarsh  
 **Roll Number:** `2500320100058`
 
+## Live Deployment
+- **Frontend (Live App):** https://fsd3-mt2-frontend-v0by.onrender.com
+- **Backend API:** https://fsd3-mt2-backend-hdt7.onrender.com
+- **GitHub Repository:** https://github.com/adarsh-rajput01/fsd3-mt2
+
 ---
 
 ## Features
