@@ -170,7 +170,7 @@ function ItemForm({ onSubmit, submitting = false }) {
             id="rollNumber"
             name="rollNumber"
             type="text"
-            placeholder="e.g., 25B01010177"
+            placeholder="e.g., 2500320100058"
             value={formData.rollNumber}
             onChange={handleChange}
             required

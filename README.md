@@ -2,8 +2,8 @@
 
 Full Stack Development – MT2 Practical Examination project built with **React.js (Vite)**, **Node.js**, **Express.js**, **MongoDB**, and **Mongoose**.
 
-**Submitted by:** Adarsh Rajput  
-**Roll Number:** `25B01010177`
+**Submitted by:** Adarsh  
+**Roll Number:** `2500320100058`
 
 ---
 

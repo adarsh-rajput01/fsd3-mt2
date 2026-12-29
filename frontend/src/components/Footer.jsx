@@ -4,7 +4,7 @@ function Footer() {
       <div className="container footer-inner">
         <p className="footer-project">Campus Lost and Found Portal &copy; {new Date().getFullYear()}</p>
         <p className="footer-student">
-          Submitted by: <strong>Adarsh Rajput</strong> &nbsp;|&nbsp; Roll No: <strong>25B01010177</strong>
+          Submitted by: <strong>Adarsh</strong> &nbsp;|&nbsp; Roll No: <strong>2500320100058</strong>
         </p>
       </div>
     </footer>
